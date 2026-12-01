@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy — Instancer</title>
+<meta name="description" content="What Instancer does and doesn't do with your data.">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700&amp;family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<meta property="og:title" content="Privacy policy — Instancer">
+<meta property="og:description" content="What Instancer does and doesn't do with your data.">
+<meta property="og:image" content="https://garagecodeworks.github.io/img/instancer-1024.png">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="./" aria-label="Instancer home"><img class="mark" src="img/instancer.svg" alt=""><img class="word" src="img/wordmark.svg" alt="Instancer"></a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="./#features">Features</a>
+      <a href="privacy.html" aria-current="page">Privacy</a>
+      <a href="support.html">Support</a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="prose">
+<div class="wrap">
+<h1>Privacy policy</h1>
+<p class="meta">Instancer by GarageCodeWorks · Last updated 1 December 2026</p>
+
+<div class="callout"><p><strong>In short:</strong> Instancer has no account, collects nothing, and sends nothing to us. The Microsoft Store version makes no network requests of its own. Your profiles, sign-ins and settings stay on your PC.</p></div>
+
+<h2>Who we are</h2>
+<p>Instancer is made by GarageCodeWorks (Adam Corbally, United Kingdom). Contact: <a href="mailto:garagecodeworks@outlook.com">garagecodeworks@outlook.com</a>.</p>
+
+<h2>What we collect</h2>
+<p>Nothing. Instancer has no telemetry, analytics, advertising or crash reporting, and no account of its own. We don't receive your name, email, usage, files or sign-ins.</p>
+
+<h2>Network</h2>
+<p>The Microsoft Store version of Instancer doesn't contact the internet. It doesn't check for updates (the Store does that) and doesn't download its own pages; its guides are built in.</p>
+<p>The apps you open with Instancer are separate programs. When you sign in to one, it talks to its own service under its own privacy policy. Instancer doesn't sit in the middle of that traffic or read it.</p>
+
+<h2>What stays on your PC</h2>
+<ul>
+<li><strong>Profiles.</strong> Each profile is a folder under <code>%USERPROFILE%\.instancer\instances</code> (on a PC that used Instancer before version 1.0, <code>.electrons</code>). If your user folder path contains a space, profiles go under <code>C:\Users\Public\instancer\&lt;id&gt;\instances</code>, where <code>&lt;id&gt;</code> is a fingerprint of your Windows account name, not the name itself. The apps you start write their own sign-in data into these folders.</li>
+<li><strong>Your list of apps and profiles</strong> (<code>library.json</code>) and a local log (<code>electrons.log</code>) in the same folder. The log records launch details such as program paths. It doesn't record account names, passwords, tokens or cookie contents.</li>
+<li><strong>Settings</strong> such as theme, language and shortcuts, in <code>%LOCALAPPDATA%\Instancer\config.json</code>. A Store install may keep this inside its own package folder; it's still on your PC.</li>
+<li><strong>A licence key</strong>, if you enter one, in the same settings file. It's checked on your PC, never online. A key may contain a short one-way fingerprint of the email it was issued to.</li>
+</ul>
+<p>Deleting a profile in Instancer deletes its folder. Uninstalling Instancer leaves your profile folders in place, so you don't lose sign-ins by accident; delete the <code>.instancer</code> folder yourself if you want them gone.</p>
+
+<h2>What Instancer looks at on your PC</h2>
+<ul>
+<li><strong>Installed apps.</strong> To find apps you can add, it reads the list of installed programs and Store apps. That list isn't sent anywhere.</li>
+<li><strong>Running programs.</strong> To show which profiles are running, it reads the names and command lines of running programs on your PC to find the ones it started. It only stops programs it started.</li>
+<li><strong>Link handling.</strong> For a few supported apps, while a profile is running, Instancer temporarily points that app's sign-in links at the profile so the sign-in lands in the right window, and puts the original setting back afterwards.</li>
+<li><strong>Optional Windows features</strong> in Settings: window titles and icons that show the profile, Start menu entries for profiles, starting with Windows, keyboard shortcuts and <code>instancer://</code> links. In the Store version these start off until you turn them on. The command line only answers commands typed on your own PC, from your own Windows account.</li>
+</ul>
+
+<h2>The Microsoft Store</h2>
+<p>When you get Instancer from the Microsoft Store, Microsoft handles the download, updates and any purchase under the <a href="https://privacy.microsoft.com/privacystatement">Microsoft Privacy Statement</a>. We may see the summary reports the Store gives every developer, such as numbers of installs and crash counts, which don't identify you.</p>
+
+<h2>If you email us</h2>
+<p>If you contact us, we use your email and message only to reply, and delete them when they're no longer needed. Please don't send passwords, sign-in codes or tokens.</p>
+
+<h2>Children</h2>
+<p>Instancer is a general-purpose tool and collects no data from anyone, including children.</p>
+
+<h2>Changes</h2>
+<p>If this policy changes, we'll update this page and the date at the top.</p>
+</div>
+</main>
+<footer class="site-foot">
+  <div class="wrap">
+    <p>Instancer by GarageCodeWorks · <a href="mailto:garagecodeworks@outlook.com">garagecodeworks@outlook.com</a><br>Not affiliated with, or endorsed by, the makers of the apps it opens. Their names belong to their owners.</p>
+    <nav aria-label="Footer"><a href="privacy.html">Privacy</a><a href="support.html">Support</a></nav>
+  </div>
+</footer>
+</body>
+</html>
