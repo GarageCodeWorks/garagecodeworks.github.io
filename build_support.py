@@ -25,7 +25,13 @@ html = HEAD("Support — Instancer","Help with Instancer: getting started, sign-
 <p>Instancer can only separate apps that accept a different data folder. If an app ignores it, the new window may close straight away and the first one comes to the front. Apps outside Instancer's supported list are marked Untested for this reason.</p>
 
 <h2>Free and Pro</h2>
-<p>Free includes 2 apps with 2 profiles each. Profiles you already have always keep working. A licence key unlocks Pro: enter it in Settings › About › Enter licence key.</p>
+<p>Free includes 2 apps with 2 profiles each. Profiles you already have always keep working.</p>
+<ul>
+<li><strong>Buy Pro:</strong> choose Upgrade in Settings › About, or in the dialog that appears at the Free limit. The Microsoft Store handles the payment.</li>
+<li><strong>Pro on another PC:</strong> sign in to the Microsoft Store with the same Microsoft account and open Instancer. Pro turns on by itself.</li>
+<li><strong>Refunds and payment questions</strong> go through Microsoft: see your order history at account.microsoft.com.</li>
+<li><strong>Have a licence key?</strong> Enter it in Settings › About › Enter licence key.</li>
+</ul>
 
 <h2>Removing Instancer</h2>
 <p>Uninstall it from Windows Settings › Apps. Your profile folders stay in <code>%USERPROFILE%\\.instancer</code> so you don't lose sign-ins by accident. Delete that folder if you want them gone.</p>

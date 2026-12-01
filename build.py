@@ -12,7 +12,7 @@ FEATURES = [
  ('<path d="M10 3v14M3 10h14"/>',"Uses the apps you already have","Instancer doesn't change or patch your apps. It starts the copy you installed, pointed at a different folder."),
  ('<circle cx="9" cy="9" r="5"/><path d="M13 13l4 4"/>',"Switch in a keystroke","Win+Shift+I opens a quick switcher from anywhere. Type a profile, press Enter."),
  ('<path d="M4 15V9l6-5 6 5v6a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1z"/>',"Lives in the tray","See what's running, start a profile or stop everything from the tray, without opening a window."),
- ('<rect x="4" y="8" width="12" height="9" rx="2"/><path d="M7 8V6a3 3 0 0 1 6 0v2"/>',"Stays on your PC","No account, no tracking, no data collection. The Store version makes no network requests of its own."),
+ ('<rect x="4" y="8" width="12" height="9" rx="2"/><path d="M7 8V6a3 3 0 0 1 6 0v2"/>',"Stays on your PC","No account, no tracking, no data collection. Your profiles and sign-ins never leave your PC."),
  ('<path d="M4 6h12M4 10h8M4 14h10"/>',"Command line and links","Start, stop or show a profile from a script, a shortcut or an instancer:// link (Pro)."),
 ]
 CARDS = "".join(f'<div class="card"><span class="ico">{ic(p)}</span><h3>{t}</h3><p>{d}</p></div>' for p,t,d in FEATURES)
@@ -53,7 +53,7 @@ html = HEAD("Instancer — run your apps as more than one person","Instancer run
     <div class="section-head"><h2>Free and Pro</h2></div>
     <div class="plans">
       <div class="card"><h3>Free</h3><ul><li>2 apps, 2 profiles each</li><li>Tray, quick switcher and search</li><li>Window labels and profile colours</li></ul></div>
-      <div class="card"><h3>Pro</h3><ul><li>Unlimited apps and profiles</li><li>Your own shortcut for each profile, Show all and Stop all</li><li>Command line, instancer:// links and the local API</li></ul></div>
+      <div class="card"><h3>Pro</h3><ul><li>Unlimited apps and profiles</li><li>Your own shortcut for each profile, Show all and Stop all</li><li>Command line, instancer:// links and the local API</li><li>One purchase in the app, through the Microsoft Store</li></ul></div>
     </div>
   </div>
 </section>
@@ -63,6 +63,7 @@ html = HEAD("Instancer — run your apps as more than one person","Instancer run
     <dl class="faq">
       <dt>Does Instancer change my apps?</dt><dd>No. It starts the copy you installed, with its own data folder for each profile. Your normal copy of the app keeps working as before.</dd>
       <dt>Is my data uploaded anywhere?</dt><dd>No. Profiles, sign-ins and settings stay on your PC. See the <a href="privacy.html">privacy policy</a>.</dd>
+      <dt>How do I get Pro?</dt><dd>Choose Upgrade in Instancer (Settings › About, or when you reach the Free limit). The Microsoft Store handles the payment, and Pro follows your Microsoft account to your other PCs.</dd>
       <dt>What do I need?</dt><dd>Windows 10 (version 2004 or later) or Windows 11, 64-bit, and the apps you want to use already installed.</dd>
       <dt>Which apps work?</dt><dd>Instancer is tested with several popular chat, team and coding apps, and shows which ones it supports. Other apps can be added too and are marked Untested.</dd>
     </dl>
