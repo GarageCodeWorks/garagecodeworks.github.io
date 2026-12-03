@@ -35,7 +35,7 @@ html = HEAD("Instancer — run your apps as more than one person","Instancer run
 <section class="band" id="see-it">
   <div class="wrap">
     <div class="section-head"><h2>Two accounts, open together</h2><p>Each profile runs in its own window and stays signed in as a different person.</p></div>
-    <figure class="shot"><img src="img/screenshot-profiles.png" width="1600" height="900" alt="Instancer's main window listing two profiles of the same app, both running." loading="lazy"></figure>
+    <figure class="shot"><video src="img/instancer-demo.mp4" poster="img/instancer-demo-poster.jpg" width="1920" height="1080" autoplay muted loop playsinline controls preload="metadata" aria-label="Demo: two ChatGPT profiles started from Instancer, each signed in to a different account, shown side by side."></video></figure>
   </div>
 </section>
 <section class="band" id="features">
