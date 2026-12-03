@@ -115,3 +115,9 @@ section.band { padding: 64px 0; border-top: 1px solid var(--line); }
   .site-nav { gap: 16px; font-size: 14px; }
   .brand img.word { display: none; }
 }
+
+/* Store launch */
+.shot { margin: 0; border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; background: var(--panel-2); }
+.shot img { display: block; width: 100%; height: auto; }
+.cta .wrap { text-align: center; display: grid; justify-items: center; gap: 14px; }
+.cta p { color: var(--muted); margin: 0; }

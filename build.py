@@ -24,12 +24,18 @@ html = HEAD("Instancer — run your apps as more than one person","Instancer run
       <h1>Run your apps as more than one person</h1>
       <p class="lead">Instancer opens desktop apps you already have, like chat, team and coding apps, in separate profiles. Each one stays signed in to a different account, side by side.</p>
       <div class="actions">
-        <span class="btn btn-primary" aria-disabled="true">Coming soon to the Microsoft Store</span>
-        <a class="btn btn-ghost" href="support.html">Questions?</a>
+        <a class="btn btn-primary" href="https://apps.microsoft.com/detail/9NPL6X5KMVPC?mode=direct">Get it from the Microsoft Store</a>
+        <a class="btn btn-ghost" href="#see-it">See it</a>
       </div>
-      <p class="note">Free for 2 apps with 2 profiles each.</p>
+      <p class="note">Free for 2 apps with 2 profiles each. Pro is a one-off purchase.</p>
     </div>
     {PIC}
+  </div>
+</section>
+<section class="band" id="see-it">
+  <div class="wrap">
+    <div class="section-head"><h2>Two accounts, open together</h2><p>Each profile runs in its own window and stays signed in as a different person.</p></div>
+    <figure class="shot"><img src="img/screenshot-profiles.png" width="1600" height="900" alt="Instancer's main window listing two profiles of the same app, both running." loading="lazy"></figure>
   </div>
 </section>
 <section class="band" id="features">
@@ -53,7 +59,7 @@ html = HEAD("Instancer — run your apps as more than one person","Instancer run
     <div class="section-head"><h2>Free and Pro</h2></div>
     <div class="plans">
       <div class="card"><h3>Free</h3><ul><li>2 apps, 2 profiles each</li><li>Tray, quick switcher and search</li><li>Window labels and profile colours</li></ul></div>
-      <div class="card"><h3>Pro</h3><ul><li>Unlimited apps and profiles</li><li>Your own shortcut for each profile, Show all and Stop all</li><li>Command line, instancer:// links and the local API</li><li>One purchase in the app, through the Microsoft Store</li></ul></div>
+      <div class="card"><h3>Pro</h3><ul><li>Unlimited apps and profiles</li><li>Your own shortcut for each profile, Show all and Stop all</li><li>Command line, instancer:// links and the local API</li><li>One-off purchase in the app, through the Microsoft Store. No subscription.</li></ul></div>
     </div>
   </div>
 </section>
@@ -67,6 +73,13 @@ html = HEAD("Instancer — run your apps as more than one person","Instancer run
       <dt>What do I need?</dt><dd>Windows 10 (version 2004 or later) or Windows 11, 64-bit, and the apps you want to use already installed.</dd>
       <dt>Which apps work?</dt><dd>Instancer is tested with several popular chat, team and coding apps, and shows which ones it supports. Other apps can be added too and are marked Untested.</dd>
     </dl>
+  </div>
+</section>
+<section class="band cta">
+  <div class="wrap">
+    <h2>Try it free</h2>
+    <p>Get Instancer from the Microsoft Store. It's free for 2 apps with 2 profiles each.</p>
+    <a class="btn btn-primary" href="https://apps.microsoft.com/detail/9NPL6X5KMVPC?mode=direct">Get it from the Microsoft Store</a>
   </div>
 </section>
 </main>
