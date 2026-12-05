@@ -50,7 +50,9 @@ h1, h2, h3 { font-family: Archivo, Inter, sans-serif; font-weight: 700; letter-s
 h1 { font-size: clamp(34px, 5vw, 52px); }
 h2 { font-size: clamp(26px, 3.4vw, 34px); }
 h3 { font-size: 18px; font-family: Inter, sans-serif; letter-spacing: 0; }
-.lead { font-size: 18px; color: var(--muted); margin: 18px 0 28px; max-width: 34em; }
+.lead { font-size: 18px; color: var(--muted); margin: 18px 0 12px; max-width: 34em; }
+.apps { font-size: 15px; color: var(--muted); margin: 0 0 28px; max-width: 34em; }
+.apps strong { color: var(--text); font-weight: 600; }
 .actions { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
 .btn { display: inline-flex; align-items: center; gap: 8px; height: 46px; padding: 0 20px; border-radius: 10px; font: 600 15px Inter, sans-serif; text-decoration: none; }
 .btn-primary { background: var(--lime); color: var(--lime-ink); }

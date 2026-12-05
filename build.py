@@ -14,15 +14,19 @@ FEATURES = [
  ('<path d="M4 15V9l6-5 6 5v6a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1z"/>',"Lives in the tray","See what's running, start a profile or stop everything from the tray, without opening a window."),
  ('<rect x="4" y="8" width="12" height="9" rx="2"/><path d="M7 8V6a3 3 0 0 1 6 0v2"/>',"Stays on your PC","No account, no tracking, no data collection. Your profiles and sign-ins never leave your PC."),
  ('<path d="M4 6h12M4 10h8M4 14h10"/>',"Command line and links","Start, stop or show a profile from a script, a shortcut or an instancer:// link (Pro)."),
+ ('<path d="M4 10a6 6 0 1 0 12 0a6 6 0 1 0-12 0"/><path d="M10 6v4l3 2"/>',"Bring in your current sign-in","Turn the account you're already using into a profile, so you don't have to sign in again."),
+ ('<rect x="2" y="4" width="7" height="12" rx="1.5"/><rect x="11" y="4" width="7" height="12" rx="1.5"/>',"Side by side in one click","Arrange puts every open window of an app next to each other, and Groups start a whole set of profiles together (Pro)."),
+ ('<path d="M3 15l4-5 3 3 4-6 3 4"/>',"See each account's limits","ChatGPT and Claude 5-hour and weekly use per account, with reset times, read from files the apps keep on your PC (Pro)."),
 ]
 CARDS = "".join(f'<div class="card"><span class="ico">{ic(p)}</span><h3>{t}</h3><p>{d}</p></div>' for p,t,d in FEATURES)
-html = HEAD("Instancer — run your apps as more than one person","Instancer runs separate signed-in profiles of the desktop apps you already have on Windows, so each stays signed in to a different account.","home") + f'''<main id="main">
+html = HEAD("Instancer — two or more accounts of ChatGPT, Claude, Gemini and more on Windows","Run separate signed-in profiles of ChatGPT, Claude, Gemini, Perplexity, Slack and other desktop apps you already have on Windows, side by side.","home") + f'''<main id="main">
 <section class="hero">
   <div class="wrap">
     <div>
       <p class="eyebrow">For Windows 10 and 11</p>
       <h1>Run your apps as more than one person</h1>
-      <p class="lead">Instancer opens desktop apps you already have, like chat, team and coding apps, in separate profiles. Each one stays signed in to a different account, side by side.</p>
+      <p class="lead">A work and a personal ChatGPT. A Gemini for your Google account and one for school. A Claude for each client. Instancer opens the desktop apps you already have in separate profiles, each signed in to a different account, side by side.</p>
+      <p class="apps">Verified with <strong>ChatGPT</strong>, <strong>Claude</strong>, <strong>Gemini</strong>, <strong>Perplexity</strong>, <strong>Slack</strong> and <strong>Discord</strong>.</p>
       <div class="actions">
         <a class="btn btn-primary" href="https://apps.microsoft.com/detail/9NPL6X5KMVPC?mode=direct">Get it from the Microsoft Store</a>
         <a class="btn btn-ghost" href="#see-it">See it</a>
@@ -58,8 +62,8 @@ html = HEAD("Instancer — run your apps as more than one person","Instancer run
   <div class="wrap">
     <div class="section-head"><h2>Free and Pro</h2></div>
     <div class="plans">
-      <div class="card"><h3>Free</h3><ul><li>2 apps, 2 profiles each</li><li>Tray, quick switcher and search</li><li>Window labels and profile colours</li></ul></div>
-      <div class="card"><h3>Pro</h3><ul><li>Unlimited apps and profiles</li><li>Your own shortcut for each profile, Show all and Stop all</li><li>Command line, instancer:// links and the local API</li><li>One-off purchase in the app, through the Microsoft Store. No subscription.</li></ul></div>
+      <div class="card"><h3>Free</h3><ul><li>2 apps, 2 profiles each</li><li>Bring in the account you're already signed into</li><li>Tray, quick switcher, Start menu and desktop shortcuts</li><li>Window labels, profile colours and a Verified badge on tested apps</li><li>Memory used by each profile</li></ul></div>
+      <div class="card"><h3>Pro · £7.99 once</h3><ul><li>Unlimited apps and profiles</li><li>Arrange windows side by side, and Groups that start together</li><li>ChatGPT and Claude limits per account, with reset times</li><li>Open Claude Code, Codex or Gemini CLI signed in as a profile's account</li><li>Your own shortcut for each profile, command line, instancer:// links and the local API</li><li>One-off purchase in the app, through the Microsoft Store. No subscription.</li></ul></div>
     </div>
   </div>
 </section>
@@ -71,14 +75,15 @@ html = HEAD("Instancer — run your apps as more than one person","Instancer run
       <dt>Is my data uploaded anywhere?</dt><dd>No. Profiles, sign-ins and settings stay on your PC. See the <a href="privacy.html">privacy policy</a>.</dd>
       <dt>How do I get Pro?</dt><dd>Choose Upgrade in Instancer (Settings › About, or when you reach the Free limit). The Microsoft Store handles the payment, and Pro follows your Microsoft account to your other PCs.</dd>
       <dt>What do I need?</dt><dd>Windows 10 (version 2004 or later) or Windows 11, 64-bit, and the apps you want to use already installed.</dd>
-      <dt>Which apps work?</dt><dd>Instancer is tested with several popular chat, team and coding apps, and shows which ones it supports. Other apps can be added too and are marked Untested.</dd>
+      <dt>Which apps work?</dt><dd>ChatGPT, Claude, Gemini, Perplexity, Slack and Discord are tested with two accounts side by side and carry a Verified badge in the app. Perplexity is marked experimental. Cursor and other Electron apps can be added too and are marked Untested.</dd>
+      <dt>Can I see how much of my AI plan I've used?</dt><dd>With Pro, each ChatGPT and Claude profile shows its 5-hour and weekly use and when it resets. The figures come from files the apps write on your PC and update after that account's next reply. Instancer never calls OpenAI or Anthropic and never uses your sign-in. Gemini and Perplexity don't publish usage, so they aren't shown.</dd>
     </dl>
   </div>
 </section>
 <section class="band cta">
   <div class="wrap">
     <h2>Try it free</h2>
-    <p>Get Instancer from the Microsoft Store. It's free for 2 apps with 2 profiles each.</p>
+    <p>Get Instancer from the Microsoft Store. It's free for 2 apps with 2 profiles each, and Pro is a one-off £7.99.</p>
     <a class="btn btn-primary" href="https://apps.microsoft.com/detail/9NPL6X5KMVPC?mode=direct">Get it from the Microsoft Store</a>
   </div>
 </section>
