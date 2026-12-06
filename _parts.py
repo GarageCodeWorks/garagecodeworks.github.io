@@ -29,7 +29,7 @@ HEAD = lambda title, desc, page: f'''<!doctype html>
 '''
 FOOT = '''<footer class="site-foot">
   <div class="wrap">
-    <p>Instancer by GarageCodeWorks · <a href="mailto:garagecodeworks@outlook.com">garagecodeworks@outlook.com</a><br>Not affiliated with, or endorsed by, the makers of the apps it opens. Their names belong to their owners.</p>
+    <p>Instancer by GarageCodeWorks · <a href="mailto:garagecodeworks@outlook.com">garagecodeworks@outlook.com</a><br>Not affiliated with, or endorsed by, OpenAI, Anthropic, Google, Perplexity AI, Slack, Discord, Anysphere or Microsoft. Product names are trademarks of their owners.</p>
     <nav aria-label="Footer"><a href="privacy.html">Privacy</a><a href="support.html">Support</a></nav>
   </div>
 </footer>

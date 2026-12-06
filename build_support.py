@@ -21,6 +21,13 @@ html = HEAD("Support — Instancer","Help with Instancer: getting started, sign-
 <li>Check the account name in the new profile before adding the next one.</li>
 </ul>
 
+<h2>App notes</h2>
+<ul>
+<li><strong>Gemini:</strong> in some countries Google finishes the sign-in on a local Google page (such as google.co.uk), which opens in your browser. Close that tab. Instancer restarts the Gemini profile by itself, already signed in.</li>
+<li><strong>Perplexity (experimental):</strong> quit the normal Perplexity while you sign a profile in. Signing out inside a profile isn't remembered; delete and recreate the profile instead.</li>
+<li><strong>Account limits (Pro):</strong> a ChatGPT or Claude profile shows its limits after that account's next reply. Claude limits need Claude Code: open it from the profile's menu once and sign in there.</li>
+</ul>
+
 <h2>A second window doesn't stay open</h2>
 <p>Instancer can only separate apps that accept a different data folder. If an app ignores it, the new window may close straight away and the first one comes to the front. Apps outside Instancer's supported list are marked Untested for this reason.</p>
 

@@ -2,7 +2,7 @@ from _parts import HEAD, FOOT
 html = HEAD("Privacy policy — Instancer","What Instancer does and doesn't do with your data.","privacy") + '''<main id="main" class="prose">
 <div class="wrap">
 <h1>Privacy policy</h1>
-<p class="meta">Instancer by GarageCodeWorks · Last updated 1 December 2026</p>
+<p class="meta">Instancer by GarageCodeWorks · Last updated 5 December 2026</p>
 
 <div class="callout"><p><strong>In short:</strong> Instancer has no account, collects nothing, and sends nothing to us. The Microsoft Store version only talks to the Microsoft Store, to check and buy Pro. Your profiles, sign-ins and settings stay on your PC.</p></div>
 
@@ -30,6 +30,12 @@ html = HEAD("Privacy policy — Instancer","What Instancer does and doesn't do w
 <li><strong>Installed apps.</strong> To find apps you can add, it reads the list of installed programs and Store apps. That list isn't sent anywhere.</li>
 <li><strong>Running programs.</strong> To show which profiles are running, it reads the names and command lines of running programs on your PC to find the ones it started. It only stops programs it started.</li>
 <li><strong>Link handling.</strong> For a few supported apps, while a profile is running, Instancer temporarily points that app's sign-in links at the profile so the sign-in lands in the right window, and puts the original setting back afterwards.</li>
+<li><strong>Memory use</strong> of the programs it started, and of itself, to show on each profile.</li>
+<li><strong>Bringing in your current sign-in.</strong> If you choose it, Instancer moves the app's own data folder into a new profile and keeps a backup. Nothing is copied anywhere else.</li>
+<li><strong>Account limits (Pro).</strong> For ChatGPT, Instancer reads the usage figures the app writes into each profile's own folder after a reply. For Claude, it reads a small file written by a status-line script it adds to that profile's own Claude Code settings, when you open Claude Code from Instancer. It reads only the limit percentages and reset times, never your chats, and makes no network calls to OpenAI or Anthropic.</li>
+<li><strong>Command-line tools (Pro).</strong> Opening Claude Code, Codex or Gemini CLI from a profile starts that tool on your PC with its settings folder inside the profile. The tool then talks to its own service under its own privacy policy.</li>
+<li><strong>Perplexity.</strong> Perplexity keeps its sign-in in Windows Credential Manager, shared by every copy. While a Perplexity profile is in use, Instancer swaps Perplexity's own Credential Manager entries for that profile's, and keeps each profile's copy in its folder, encrypted by Windows for your account only. It touches no other entries.</li>
+<li><strong>Gemini.</strong> While a Gemini profile runs, Instancer reads Gemini's own log on your PC to notice when a sign-in finishes in your browser, so it can restart that profile signed in.</li>
 <li><strong>Optional Windows features</strong> in Settings: window titles and icons that show the profile, Start menu entries for profiles, starting with Windows, keyboard shortcuts and <code>instancer://</code> links. In the Store version these start off until you turn them on. The command line only answers commands typed on your own PC, from your own Windows account.</li>
 </ul>
 
